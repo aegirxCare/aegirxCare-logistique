@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: aegirxCare-logistique
+
+server:
+  port: ${PORT:8080}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+springdoc:
+  api-docs:
+    path: /api/logistique/v3/api-docs
+  swagger-ui:
+    path: /api/logistique/swagger-ui.html
